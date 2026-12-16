@@ -1,6 +1,7 @@
 [
   {
     "title": "Birthday Game Show",
+    "tag": "Vibe coding",
     "description": "A game show I made for my birthday -- a series of virtual puzzles, trivia, and mini-game clones based on pop culture and facts about me.",
     "image": "gameshow.png",
     "links": {
