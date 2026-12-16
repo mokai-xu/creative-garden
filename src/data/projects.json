@@ -1,5 +1,13 @@
 [
   {
+    "title": "Birthday Game Show",
+    "description": "A game show I made for my birthday -- a series of virtual puzzles, trivia, and mini-game clones based on pop culture and facts about me.",
+    "image": "gameshow.png",
+    "links": {
+      "external": "https://mx-bday-gameshow.web.app"
+    }
+  },
+  {
     "title": "Beyond the Clouds Single",
     "tag": "Music project",
     "description": "Beyond the Clouds is about looking past the horizon toward what we can't yet see. The track drifts between mystery and calm, an invitation to wander somewhere above the noise and find a quiet kind of peace waiting there.",
